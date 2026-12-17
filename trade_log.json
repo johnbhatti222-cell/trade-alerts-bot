@@ -535,8 +535,8 @@
     "sl": 161.52280071428572,
     "tp": 162.28800857142858,
     "entry_time": "2026-12-15 14:15:00",
-    "status": "open",
-    "closed_time": null
+    "status": "LOSS",
+    "closed_time": "2026-12-17 23:45:00"
   },
   {
     "symbol": "USD/JPY",
@@ -546,8 +546,8 @@
     "sl": 161.50142285714284,
     "tp": 163.19635428571428,
     "entry_time": "2026-12-16 21:15:00",
-    "status": "open",
-    "closed_time": null
+    "status": "LOSS",
+    "closed_time": "2026-12-17 23:45:00"
   },
   {
     "symbol": "USD/JPY",
@@ -557,7 +557,7 @@
     "sl": 161.49350142857142,
     "tp": 163.26754714285713,
     "entry_time": "2026-12-17 18:00:00",
-    "status": "open",
-    "closed_time": null
+    "status": "LOSS",
+    "closed_time": "2026-12-17 23:00:00"
   }
 ]
