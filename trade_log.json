@@ -524,8 +524,8 @@
     "sl": 160.86766785714286,
     "tp": 163.0564442857143,
     "entry_time": "2026-12-14 17:45:00",
-    "status": "open",
-    "closed_time": null
+    "status": "LOSS",
+    "closed_time": "2026-12-18 16:30:00"
   },
   {
     "symbol": "USD/JPY",
