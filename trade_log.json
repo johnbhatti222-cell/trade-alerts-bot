@@ -581,5 +581,16 @@
     "entry_time": "2026-12-24 18:45:00",
     "status": "open",
     "closed_time": null
+  },
+  {
+    "symbol": "USD/JPY",
+    "timeframe": "15min",
+    "direction": "LONG",
+    "entry": 161.91557,
+    "sl": 161.30809535714286,
+    "tp": 163.13051928571429,
+    "entry_time": "2026-12-25 07:45:00",
+    "status": "open",
+    "closed_time": null
   }
 ]
