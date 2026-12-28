@@ -568,8 +568,8 @@
     "sl": 161.2736775,
     "tp": 162.90199500000003,
     "entry_time": "2026-12-24 08:00:00",
-    "status": "open",
-    "closed_time": null
+    "status": "WIN",
+    "closed_time": "2026-12-28 20:30:00"
   },
   {
     "symbol": "USD/JPY",
